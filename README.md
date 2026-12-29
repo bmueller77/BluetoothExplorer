@@ -9,7 +9,7 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.23.21.8 | [Bluetooth-Explorer-0.23.21.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.21.8.apk) | `5db2a1eba979958d426ae567b5d77f8f3f38af1890fa980641619fbe45d6c0df` |
+| 0.31.22.8 | [Bluetooth-Explorer-0.31.22.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.31.22.8.apk) | `0648dc54d94ede81e8e29c9288c5b42cabc345b543d6d1963e6c152dcac863e1` |
 
 Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
@@ -107,6 +107,15 @@ höchstens einmal am Tag. Das ist zunächst ausgeschaltet.
 - Geräte mit dem genormten Uhr-Dienst \*: Uhr lesen und, wenn das Gerät es erlaubt, stellen
 
 \* Nach der Beschreibung des Protokolls eingebaut, in dieser App noch nicht an einem echten Gerät bestätigt.
+
+**Smarthome (nur Mithören, ohne Verbindung)**
+- Shelly BLU H&T (SBHT-…) \*: Temperatur, Luftfeuchte, Licht, Akku
+- Shelly BLU Taster (SBBT-…) \*: Tastendruck, Akku
+- Andere Sensoren im Format BTHome \*: dieselben Werte, wenn sie unverschlüsselt senden
+- SwitchBot Bot \*: Betriebsart, Zustand, Akku
+
+**Nur erkannt (über WLAN zu steuern, nicht über Bluetooth)**
+- SwitchBot Hub Mini, Govee-Lampen, LaMetric Time, Shelly Gen4 sowie Samsung-Fernseher und -Monitore \*: kein Auslesen und keine Bedienung über Bluetooth
 
 Viele weitere Geräte lassen sich selbst einrichten.
 

@@ -1,11 +1,25 @@
 {
-  "version": "0.23.21.8",
-  "build": 21,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.21.8.apk",
-  "sha256": "5db2a1eba979958d426ae567b5d77f8f3f38af1890fa980641619fbe45d6c0df",
-  "size": 368120,
+  "version": "0.31.22.8",
+  "build": 22,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.31.22.8.apk",
+  "sha256": "0648dc54d94ede81e8e29c9288c5b42cabc345b543d6d1963e6c152dcac863e1",
+  "size": 376536,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 22,
+      "version": "0.31.22.8",
+      "neu": [
+        "Shelly BLU H&T, Shelly BLU Taster und SwitchBot Bot zeigen ihre Werte ohne Verbindung.",
+        "Die App erkennt jetzt auch SwitchBot Hub Mini, Govee-Lampen, LaMetric Time, Shelly Gen4 sowie Samsung-Fernseher und -Monitore.",
+        "Ein unbekannter Dienst in Govee-Lampen ist zur Sicherheit gesperrt."
+      ],
+      "neu_en": [
+        "Shelly BLU H&T, Shelly BLU Button and SwitchBot Bot show their values without a connection.",
+        "The app now also recognises SwitchBot Hub Mini, Govee lamps, LaMetric Time, Shelly Gen4, and Samsung TVs and monitors.",
+        "An unknown service in Govee lamps is locked for safety."
+      ]
+    },
     {
       "build": 21,
       "version": "0.23.21.8",
