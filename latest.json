@@ -1,0 +1,24 @@
+{
+  "version": "0.23.20.7",
+  "build": 20,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.20.7.apk",
+  "sha256": "94c21534b95ce7bd38675c788bd780488f49d03c96030dc5c4705fa06bac91c6",
+  "size": 368120,
+  "date": "2026-12-29",
+  "history": [
+    {
+      "build": 20,
+      "version": "0.23.20.7",
+      "neu": [
+        "Die App kann sich über GitHub selbst aktualisieren, auf Wunsch sucht sie beim Öffnen automatisch.",
+        "Anleitung in der App, mit einer Liste der bekannten Geräte.",
+        "Unter „Unterstützen“ können Sie freiwillig etwas zur Entwicklung beitragen."
+      ],
+      "neu_en": [
+        "The app can update itself via GitHub and, if you like, search automatically when you open it.",
+        "A guide inside the app, with a list of known devices.",
+        "Under “Support” you can make a voluntary contribution to the development."
+      ]
+    }
+  ]
+}
