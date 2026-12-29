@@ -9,9 +9,9 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.23.20.7 | [Bluetooth-Explorer-0.23.20.7.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.20.7.apk) | `94c21534b95ce7bd38675c788bd780488f49d03c96030dc5c4705fa06bac91c6` |
+| 0.23.21.8 | [Bluetooth-Explorer-0.23.21.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.21.8.apk) | `5db2a1eba979958d426ae567b5d77f8f3f38af1890fa980641619fbe45d6c0df` |
 
-As of 2026-12-29. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
+As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
 
 ## Guide

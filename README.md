@@ -9,9 +9,9 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.23.20.7 | [Bluetooth-Explorer-0.23.20.7.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.20.7.apk) | `94c21534b95ce7bd38675c788bd780488f49d03c96030dc5c4705fa06bac91c6` |
+| 0.23.21.8 | [Bluetooth-Explorer-0.23.21.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.21.8.apk) | `5db2a1eba979958d426ae567b5d77f8f3f38af1890fa980641619fbe45d6c0df` |
 
-Stand: 29.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
+Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
 ## Anleitung
 

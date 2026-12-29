@@ -1,11 +1,23 @@
 {
-  "version": "0.23.20.7",
-  "build": 20,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.20.7.apk",
-  "sha256": "94c21534b95ce7bd38675c788bd780488f49d03c96030dc5c4705fa06bac91c6",
+  "version": "0.23.21.8",
+  "build": 21,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.23.21.8.apk",
+  "sha256": "5db2a1eba979958d426ae567b5d77f8f3f38af1890fa980641619fbe45d6c0df",
   "size": 368120,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "history": [
+    {
+      "build": 21,
+      "version": "0.23.21.8",
+      "neu": [
+        "Die Bytereihenfolge heißt jetzt überall Big Endian und Little Endian.",
+        "Beurer GL 49: Der überholte Hinweis, das Stellen der Uhr sei nicht geprüft, ist entfernt."
+      ],
+      "neu_en": [
+        "Byte order is now called big-endian and little-endian everywhere.",
+        "Beurer GL 49: removed the outdated note that setting the clock had not been tested."
+      ]
+    },
     {
       "build": 20,
       "version": "0.23.20.7",
