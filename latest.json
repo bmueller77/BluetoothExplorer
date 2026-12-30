@@ -1,11 +1,23 @@
 {
-  "version": "0.34.27.8",
-  "build": 26,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.34.27.8.apk",
-  "sha256": "3441185c0ded8da346d1f5475f61887e8acf30543ccd4c424d5b286a3ab379bc",
-  "size": 392990,
+  "version": "0.35.28.8",
+  "build": 27,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.35.28.8.apk",
+  "sha256": "26f650937a70d2cd9321eb7e60b34692fd2bbf7cb51ee6b85dd6e69774d4c3dc",
+  "size": 401182,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 27,
+      "version": "0.35.28.8",
+      "neu": [
+        "Neu: Mit „Laufend suchen“ bleibt die Suche an, und das Radar wandert live mit.",
+        "Das Radar sieht jetzt aus wie ein echtes, mit umlaufendem Suchstrahl."
+      ],
+      "neu_en": [
+        "New: with “Keep scanning” the search stays on and the radar moves along live.",
+        "The radar now looks like a real one, with a rotating beam."
+      ]
+    },
     {
       "build": 26,
       "version": "0.34.27.8",

@@ -9,7 +9,7 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.34.27.8 | [Bluetooth-Explorer-0.34.27.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.34.27.8.apk) | `3441185c0ded8da346d1f5475f61887e8acf30543ccd4c424d5b286a3ab379bc` |
+| 0.35.28.8 | [Bluetooth-Explorer-0.35.28.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.35.28.8.apk) | `26f650937a70d2cd9321eb7e60b34692fd2bbf7cb51ee6b85dd6e69774d4c3dc` |
 
 As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
@@ -35,7 +35,7 @@ The same guide is also in the app, behind the question mark at the top right.
 
 Is your device missing from the list? Tap “My device is not in the list”.
 
-Under “Devices nearby” you switch between “List” and “Radar”. The radar shows this phone in the middle and three rings: near, medium and far. The distance is estimated from the signal strength; Bluetooth does not know a direction, so the angle means nothing. Tap the heading “Your devices” to collapse or expand your own devices.
+Under “Devices nearby” you switch between “List” and “Radar”. The radar shows this phone in the middle and three rings: near, medium and far. The distance is estimated from the signal strength; Bluetooth does not know a direction, so the angle means nothing. The search ends after 30 seconds. With “Keep scanning” it continues, and the radar moves along as you walk around. That uses more battery. It only runs while the start page is visible. Tap the heading “Your devices” to collapse or expand your own devices.
 
 ### 3. Read values
 

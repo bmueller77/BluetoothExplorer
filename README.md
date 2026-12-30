@@ -9,7 +9,7 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.34.27.8 | [Bluetooth-Explorer-0.34.27.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.34.27.8.apk) | `3441185c0ded8da346d1f5475f61887e8acf30543ccd4c424d5b286a3ab379bc` |
+| 0.35.28.8 | [Bluetooth-Explorer-0.35.28.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.35.28.8.apk) | `26f650937a70d2cd9321eb7e60b34692fd2bbf7cb51ee6b85dd6e69774d4c3dc` |
 
 Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
@@ -34,7 +34,7 @@ Dieselbe Anleitung steht auch in der App, hinter dem Fragezeichen oben rechts.
 
 Ihr Gerät fehlt in der Liste? Tippen Sie auf „Mein Gerät ist nicht dabei“.
 
-Unter „Geräte in der Nähe“ wechseln Sie zwischen „Liste“ und „Radar“. Das Radar zeigt dieses Handy in der Mitte und drei Ringe: nah, mittel und weit. Der Abstand ist aus der Signalstärke geschätzt; eine Richtung kennt Bluetooth nicht, der Winkel bedeutet also nichts. Ein Tipp auf die Überschrift „Ihre Geräte“ klappt Ihre eigenen Geräte zu oder auf.
+Unter „Geräte in der Nähe“ wechseln Sie zwischen „Liste“ und „Radar“. Das Radar zeigt dieses Handy in der Mitte und drei Ringe: nah, mittel und weit. Der Abstand ist aus der Signalstärke geschätzt; eine Richtung kennt Bluetooth nicht, der Winkel bedeutet also nichts. Die Suche endet nach 30 Sekunden. Mit „Laufend suchen“ geht sie weiter, und das Radar wandert mit, wenn Sie umhergehen. Das braucht mehr Akku. Sie läuft nur, solange die Startseite zu sehen ist. Ein Tipp auf die Überschrift „Ihre Geräte“ klappt Ihre eigenen Geräte zu oder auf.
 
 ### 3. Werte ablesen
 
