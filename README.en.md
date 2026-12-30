@@ -9,7 +9,7 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.32.23.8 | [Bluetooth-Explorer-0.32.23.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.23.8.apk) | `45c3222043f3d9f1fa433e7610fd57af21c74ca22547ff1562bdc1518616084b` |
+| 0.32.24.8 | [Bluetooth-Explorer-0.32.24.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.24.8.apk) | `fbb38e3c1421a5c172d74961ae50f7a21c4862614bad013f6e9b2c240bc235c6` |
 
 As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
@@ -72,7 +72,7 @@ the device.
 
 ### 7. Update
 
-Under “Updates” (arrow symbol at the top right) the app looks for a new version, downloads it and checks it. Android asks once more before installing.
+Under “Updates” in the menu at the top right of the start page, the app looks for a new version, downloads it and checks it. Android asks once more before installing.
 The devices you have set up are kept. If you like, the app searches by itself when you open it, at most once a day. This is
 switched off at first.
 

@@ -9,7 +9,7 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.32.23.8 | [Bluetooth-Explorer-0.32.23.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.23.8.apk) | `45c3222043f3d9f1fa433e7610fd57af21c74ca22547ff1562bdc1518616084b` |
+| 0.32.24.8 | [Bluetooth-Explorer-0.32.24.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.24.8.apk) | `fbb38e3c1421a5c172d74961ae50f7a21c4862614bad013f6e9b2c240bc235c6` |
 
 Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
@@ -72,7 +72,7 @@ Quellen, denen Sie vertrauen: Sie können auch Befehle an das Gerät enthalten.
 
 ### 7. Aktualisieren
 
-Unter „Updates“ (Pfeilsymbol oben rechts) sucht die App nach einer neuen Version, lädt sie herunter und prüft sie. Android fragt vor dem
+Unter „Updates“ im Menü oben rechts auf der Startseite sucht die App nach einer neuen Version, lädt sie herunter und prüft sie. Android fragt vor dem
 Installieren noch einmal nach. Ihre eingerichteten Geräte bleiben erhalten. Auf Wunsch sucht die App beim Öffnen selbst,
 höchstens einmal am Tag. Das ist zunächst ausgeschaltet.
 

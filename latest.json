@@ -1,11 +1,21 @@
 {
-  "version": "0.32.23.8",
-  "build": 23,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.23.8.apk",
-  "sha256": "45c3222043f3d9f1fa433e7610fd57af21c74ca22547ff1562bdc1518616084b",
-  "size": 380632,
+  "version": "0.32.24.8",
+  "build": 24,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.24.8.apk",
+  "sha256": "fbb38e3c1421a5c172d74961ae50f7a21c4862614bad013f6e9b2c240bc235c6",
+  "size": 384728,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 24,
+      "version": "0.32.24.8",
+      "neu": [
+        "Anleitung, Updates und Unterstützen finden Sie jetzt im Menü oben rechts auf der Startseite."
+      ],
+      "neu_en": [
+        "Guide, Updates and Support are now in the menu at the top right of the start page."
+      ]
+    },
     {
       "build": 23,
       "version": "0.32.23.8",
