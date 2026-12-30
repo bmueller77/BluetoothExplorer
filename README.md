@@ -9,7 +9,7 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.31.22.8 | [Bluetooth-Explorer-0.31.22.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.31.22.8.apk) | `0648dc54d94ede81e8e29c9288c5b42cabc345b543d6d1963e6c152dcac863e1` |
+| 0.32.23.8 | [Bluetooth-Explorer-0.32.23.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.23.8.apk) | `45c3222043f3d9f1fa433e7610fd57af21c74ca22547ff1562bdc1518616084b` |
 
 Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
@@ -60,8 +60,9 @@ Kommt nichts an, lassen Sie das Gerät etwas messen oder drücken Sie eine Taste
   Punkt erscheint nur, wenn die App die Uhr des Geräts kennt.
 - **Für Experten:** Kanäle, Rohdaten, eigene Funktionen und Befehle sowie der Bericht.
 
-Senden Sie nur Befehle, deren Wirkung Sie kennen. Ein falscher Befehl kann Einstellungen des Geräts verändern. Bekannte
-Kanäle für Firmware-Updates sind gesperrt.
+> **⚠️ Achtung: Experten-Bereich.** Diese Kanäle und Befehle sind normalerweise gesperrt. Was ein Gerät damit macht, ist oft nicht dokumentiert. Ein falscher Befehl kann Einstellungen verändern, Daten löschen oder das Gerät dauerhaft unbrauchbar machen. Nutzen Sie dies nur auf eigene Gefahr und nur mit Geräten, die Ihnen gehören. Der Entwickler übernimmt keine Verantwortung für Schäden jeglicher Art.
+
+Öffnen Sie einen gesperrten Kanal, zeigt die App diese Warnung einmal je Verbindung. Vor jedem Befehl an einen solchen Kanal fragt sie erneut.
 
 ### 6. Einstellungen weitergeben
 
@@ -82,8 +83,7 @@ höchstens einmal am Tag. Das ist zunächst ausgeschaltet.
 - **Keine Verbindung:** Schalten Sie das Gerät aus und wieder ein. Hilft das nicht, entfernen Sie die Kopplung in den Bluetooth-Einstellungen des Handys und koppeln
   Sie neu.
 - **Es kommen keine Werte:** Manche Geräte sprechen nur verschlüsselt oder nur mit der App des Herstellers.
-- **Fehler melden:** Unter „Für Experten“ gibt es „Bericht ansehen und senden“. Adressen sind darin gekürzt und
-  Seriennummern verborgen, Ihre Messwerte stehen aber drin. Stellen Sie ihn deshalb nicht öffentlich ein, auch nicht hier unter „Issues“.
+- **Fehler melden:** Unter „Für Experten“ gibt es „Bericht ansehen und senden“. Adressen sind darin gekürzt; die Seriennummer ist verborgen, solange Sie den Haken „Seriennummer anonymisieren“ gesetzt lassen. Ihre Messwerte stehen aber drin. Stellen Sie ihn deshalb nicht öffentlich ein, auch nicht hier unter „Issues“.
 
 ## Diese Geräte kennt die App
 

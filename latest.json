@@ -1,11 +1,23 @@
 {
-  "version": "0.31.22.8",
-  "build": 22,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.31.22.8.apk",
-  "sha256": "0648dc54d94ede81e8e29c9288c5b42cabc345b543d6d1963e6c152dcac863e1",
-  "size": 376536,
+  "version": "0.32.23.8",
+  "build": 23,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.23.8.apk",
+  "sha256": "45c3222043f3d9f1fa433e7610fd57af21c74ca22547ff1562bdc1518616084b",
+  "size": 380632,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 23,
+      "version": "0.32.23.8",
+      "neu": [
+        "Für Experten: Gesperrte Kanäle und Befehle lassen sich nach einer Warnung auf eigene Gefahr nutzen.",
+        "Im Bericht können Sie wählen, ob die Seriennummer verborgen wird. Der Haken ist immer gesetzt."
+      ],
+      "neu_en": [
+        "For experts: locked channels and commands can be used at your own risk after a warning.",
+        "In the report you can choose whether the serial number is hidden. The box is always ticked at first."
+      ]
+    },
     {
       "build": 22,
       "version": "0.31.22.8",

@@ -9,7 +9,7 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.31.22.8 | [Bluetooth-Explorer-0.31.22.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.31.22.8.apk) | `0648dc54d94ede81e8e29c9288c5b42cabc345b543d6d1963e6c152dcac863e1` |
+| 0.32.23.8 | [Bluetooth-Explorer-0.32.23.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.23.8.apk) | `45c3222043f3d9f1fa433e7610fd57af21c74ca22547ff1562bdc1518616084b` |
 
 As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
@@ -60,8 +60,9 @@ Use “Set up something new” to add switches, sliders and buttons, as far as t
   for devices whose clock the app knows.
 - **For experts:** channels, raw data, your own functions and commands, and the report.
 
-Only send commands whose effect you know. A wrong command can change the device's settings. Known channels for
-firmware updates are locked.
+> **⚠️ Caution: expert area.** These channels and commands are normally locked. What a device does with them is often undocumented. A wrong command can change settings, erase data or permanently damage the device. Use this at your own risk and only with devices you own. The developer accepts no responsibility for damage of any kind.
+
+When you open a locked channel, the app shows this warning once per connection. Before every command to such a channel it asks again.
 
 ### 6. Share settings
 
@@ -81,8 +82,7 @@ switched off at first.
   connected to another app or phone?
 - **No connection:** Switch the device off and on again. If that does not help, remove the pairing in the phone's Bluetooth settings and pair again.
 - **No values arrive:** Some devices only talk encrypted or only to the manufacturer's app.
-- **Report a problem:** Under “For experts” there is “View and send report”. Addresses are shortened and serial numbers
-  hidden, but your readings are included. So do not post it publicly, not even here under “Issues”.
+- **Report a problem:** Under “For experts” there is “View and send report”. Addresses are shortened; the serial number is hidden as long as you keep the “Anonymise serial number” box ticked. Your readings are included, though. So do not post it publicly, not even here under “Issues”.
 
 ## Devices the app knows
 
