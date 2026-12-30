@@ -9,7 +9,7 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.32.24.8 | [Bluetooth-Explorer-0.32.24.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.24.8.apk) | `fbb38e3c1421a5c172d74961ae50f7a21c4862614bad013f6e9b2c240bc235c6` |
+| 0.33.25.8 | [Bluetooth-Explorer-0.33.25.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.33.25.8.apk) | `c8c2eebc89896906fe08a075584fee7b607ae672225d36f4aedf3a9932a6a7b9` |
 
 As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
@@ -104,6 +104,7 @@ switched off at first.
 - Anker Prime power bank (A1340): battery, temperature, power of each port
 - Philips Hue lamp \*: switch, brightness, colours
 - Devices with the standard clock service \*: read the clock, set it if the device allows it
+- Devices with the standard heart rate service, such as Galaxy Fit3: live pulse
 
 \* Built according to the protocol description, not yet confirmed in this app with a real device.
 

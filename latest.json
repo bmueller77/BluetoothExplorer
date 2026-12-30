@@ -1,11 +1,23 @@
 {
-  "version": "0.32.24.8",
-  "build": 24,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.24.8.apk",
-  "sha256": "fbb38e3c1421a5c172d74961ae50f7a21c4862614bad013f6e9b2c240bc235c6",
+  "version": "0.33.25.8",
+  "build": 25,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.33.25.8.apk",
+  "sha256": "c8c2eebc89896906fe08a075584fee7b607ae672225d36f4aedf3a9932a6a7b9",
   "size": 384728,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 25,
+      "version": "0.33.25.8",
+      "neu": [
+        "Geräte mit dem genormten Puls-Dienst, etwa Galaxy Fit3, zeigen den Puls live, ganz ohne Einrichten.",
+        "Verwaltungskanäle heißen jetzt „GATT-Verwaltung“ statt „Firmware-Update“."
+      ],
+      "neu_en": [
+        "Devices with the standard heart rate service, such as Galaxy Fit3, show the pulse live without any setup.",
+        "Management channels are now labelled “GATT management” instead of “firmware update”."
+      ]
+    },
     {
       "build": 24,
       "version": "0.32.24.8",

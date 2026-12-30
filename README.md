@@ -9,7 +9,7 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.32.24.8 | [Bluetooth-Explorer-0.32.24.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.32.24.8.apk) | `fbb38e3c1421a5c172d74961ae50f7a21c4862614bad013f6e9b2c240bc235c6` |
+| 0.33.25.8 | [Bluetooth-Explorer-0.33.25.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.33.25.8.apk) | `c8c2eebc89896906fe08a075584fee7b607ae672225d36f4aedf3a9932a6a7b9` |
 
 Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
@@ -105,6 +105,7 @@ höchstens einmal am Tag. Das ist zunächst ausgeschaltet.
 - Anker-Prime-Powerbank (A1340): Akku, Temperatur, Leistung je Anschluss
 - Philips-Hue-Lampe \*: schalten, Helligkeit, Farben
 - Geräte mit dem genormten Uhr-Dienst \*: Uhr lesen und, wenn das Gerät es erlaubt, stellen
+- Geräte mit dem genormten Puls-Dienst, etwa Galaxy Fit3: Puls live
 
 \* Nach der Beschreibung des Protokolls eingebaut, in dieser App noch nicht an einem echten Gerät bestätigt.
 
