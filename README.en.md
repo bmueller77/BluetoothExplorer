@@ -9,7 +9,7 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.33.25.8 | [Bluetooth-Explorer-0.33.25.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.33.25.8.apk) | `c8c2eebc89896906fe08a075584fee7b607ae672225d36f4aedf3a9932a6a7b9` |
+| 0.34.27.8 | [Bluetooth-Explorer-0.34.27.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.34.27.8.apk) | `3441185c0ded8da346d1f5475f61887e8acf30543ccd4c424d5b286a3ab379bc` |
 
 As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
@@ -29,11 +29,13 @@ The same guide is also in the app, behind the question mark at the top right.
 
 1. Switch the device on and hold it close to the phone.
 2. Close the manufacturer's app completely. Many devices only talk to one app at a time.
-3. Tap the device in the list.
+3. Tap the device in the list or on the radar.
 4. Some devices have to be paired once, for example blood glucose meters. The app then tells you what to do. If the device
    shows a code, enter or confirm it on the phone.
 
 Is your device missing from the list? Tap “My device is not in the list”.
+
+Under “Devices nearby” you switch between “List” and “Radar”. The radar shows this phone in the middle and three rings: near, medium and far. The distance is estimated from the signal strength; Bluetooth does not know a direction, so the angle means nothing. Tap the heading “Your devices” to collapse or expand your own devices.
 
 ### 3. Read values
 

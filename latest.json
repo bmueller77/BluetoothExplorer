@@ -1,11 +1,25 @@
 {
-  "version": "0.33.25.8",
-  "build": 25,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.33.25.8.apk",
-  "sha256": "c8c2eebc89896906fe08a075584fee7b607ae672225d36f4aedf3a9932a6a7b9",
-  "size": 384728,
+  "version": "0.34.27.8",
+  "build": 26,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.34.27.8.apk",
+  "sha256": "3441185c0ded8da346d1f5475f61887e8acf30543ccd4c424d5b286a3ab379bc",
+  "size": 392990,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 26,
+      "version": "0.34.27.8",
+      "neu": [
+        "Neu: Radar-Ansicht. Sie zeigt auf einen Blick, welche Geräte nah, mittel oder weit weg sind.",
+        "Die Liste „Ihre Geräte“ lässt sich zuklappen.",
+        "Das Menü oben rechts hat jetzt das Symbol mit drei Strichen."
+      ],
+      "neu_en": [
+        "New: radar view. It shows at a glance which devices are near, at medium range or far away.",
+        "The list “Your devices” can be collapsed.",
+        "The menu at the top right now has the three-line icon."
+      ]
+    },
     {
       "build": 25,
       "version": "0.33.25.8",

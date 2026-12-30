@@ -9,7 +9,7 @@ erkennt sie von selbst. Bei unbekannten hilft sie Schritt für Schritt herauszuf
 
 | Version | Datei | SHA-256 |
 |---|---|---|
-| 0.33.25.8 | [Bluetooth-Explorer-0.33.25.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.33.25.8.apk) | `c8c2eebc89896906fe08a075584fee7b607ae672225d36f4aedf3a9932a6a7b9` |
+| 0.34.27.8 | [Bluetooth-Explorer-0.34.27.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.34.27.8.apk) | `3441185c0ded8da346d1f5475f61887e8acf30543ccd4c424d5b286a3ab379bc` |
 
 Stand: 30.12.2026. Benötigt wird Android 8.0 oder neuer und ein Handy mit Bluetooth LE.
 
@@ -28,11 +28,13 @@ Dieselbe Anleitung steht auch in der App, hinter dem Fragezeichen oben rechts.
 
 1. Schalten Sie das Gerät ein und halten Sie es nah an das Handy.
 2. Schließen Sie die App des Herstellers ganz. Viele Geräte sprechen immer nur mit einer App.
-3. Tippen Sie das Gerät in der Liste an.
+3. Tippen Sie das Gerät in der Liste oder im Radar an.
 4. Manche Geräte müssen einmal gekoppelt werden, zum Beispiel Blutzuckermessgeräte. Die App sagt Ihnen dann, was zu tun
    ist. Zeigt das Gerät einen Code, tippen Sie ihn auf dem Handy ein oder bestätigen Sie ihn dort.
 
 Ihr Gerät fehlt in der Liste? Tippen Sie auf „Mein Gerät ist nicht dabei“.
+
+Unter „Geräte in der Nähe“ wechseln Sie zwischen „Liste“ und „Radar“. Das Radar zeigt dieses Handy in der Mitte und drei Ringe: nah, mittel und weit. Der Abstand ist aus der Signalstärke geschätzt; eine Richtung kennt Bluetooth nicht, der Winkel bedeutet also nichts. Ein Tipp auf die Überschrift „Ihre Geräte“ klappt Ihre eigenen Geräte zu oder auf.
 
 ### 3. Werte ablesen
 
