@@ -11,7 +11,7 @@
       "version": "0.32.23.8",
       "neu": [
         "Für Experten: Gesperrte Kanäle und Befehle lassen sich nach einer Warnung auf eigene Gefahr nutzen.",
-        "Im Bericht können Sie wählen, ob die Seriennummer verborgen wird. Der Haken ist immer gesetzt."
+        "Im Bericht können Sie wählen, ob die Seriennummer verborgen wird. Der Haken ist beim Öffnen immer gesetzt."
       ],
       "neu_en": [
         "For experts: locked channels and commands can be used at your own risk after a warning.",
