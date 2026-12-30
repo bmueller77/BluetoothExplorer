@@ -1,11 +1,21 @@
 {
-  "version": "0.35.28.8",
-  "build": 27,
-  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.35.28.8.apk",
-  "sha256": "26f650937a70d2cd9321eb7e60b34692fd2bbf7cb51ee6b85dd6e69774d4c3dc",
+  "version": "0.36.28.8",
+  "build": 28,
+  "apk": "https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.36.28.8.apk",
+  "sha256": "b7664fb8a599135e3a8332e7be1a02dea9cb04a9638b8bd952d3453cd1492593",
   "size": 401182,
   "date": "2026-12-30",
   "history": [
+    {
+      "build": 28,
+      "version": "0.36.28.8",
+      "neu": [
+        "Die Küchenwaage CK829BLE zeigt ihr Gewicht live, ganz ohne Verbindung."
+      ],
+      "neu_en": [
+        "The CK829BLE kitchen scale shows its weight live, without a connection."
+      ]
+    },
     {
       "build": 27,
       "version": "0.35.28.8",

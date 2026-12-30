@@ -9,7 +9,7 @@ by itself. For unknown ones it helps you find out, step by step, which number me
 
 | Version | File | SHA-256 |
 |---|---|---|
-| 0.35.28.8 | [Bluetooth-Explorer-0.35.28.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.35.28.8.apk) | `26f650937a70d2cd9321eb7e60b34692fd2bbf7cb51ee6b85dd6e69774d4c3dc` |
+| 0.36.28.8 | [Bluetooth-Explorer-0.36.28.8.apk](https://raw.githubusercontent.com/bmueller77/BluetoothExplorer/main/apk/Bluetooth-Explorer-0.36.28.8.apk) | `b7664fb8a599135e3a8332e7be1a02dea9cb04a9638b8bd952d3453cd1492593` |
 
 As of 2026-12-30. Requires Android 8.0 or newer and a phone with Bluetooth LE. The app is in German if your phone is set to
 German, otherwise in English.
@@ -90,6 +90,7 @@ switched off at first.
 
 **Scales**
 - Arboleaf kitchen scale (QN-KS): weight, tare, change unit, switch off
+- CK829BLE kitchen scale (LFSc): weight (listening only)
 - Beurer BF 990 and BF 500 \*: weight and body values, read and set the clock
 - Soehnle Shape Sense Connect Lite \*: weight and body values, read and set the clock
 - Arboleaf CS10P (QN-Scale) \*: weight and body values
